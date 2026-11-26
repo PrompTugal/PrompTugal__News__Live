@@ -19,7 +19,8 @@
     "label": "live.b-promptugal",
     "fingerprint": "sha256:b4cb807b645bfdc3",
     "signing_fingerprint": "sha256:d55c7440d6943a95"
-   }
+   },
+   "superseded": "2026-11-26T02:38:39Z"
   },
   {
    "id": "live-b-ssh-signing",
@@ -37,7 +38,26 @@
     ],
     "from": "2026-11-19"
    },
-   "for": "Dinis (PrompTugal__News__Website board/guidance/2026-11-19-signed-commits-paid-search-and-free-embeds.md, section 2)"
+   "for": "Dinis (PrompTugal__News__Website board/guidance/2026-11-19-signed-commits-paid-search-and-free-embeds.md, section 2)",
+   "superseded": "2026-11-26T02:38:39Z"
+  },
+  {
+   "id": "cl-6-live-ssh-signing",
+   "label": "cl-6.live@PrompTugal.dinis, commit signing (Claude Code cloud session)",
+   "agent": "cl-6.live@PrompTugal.dinis",
+   "role": "Lead of live.promptugal.news (successor of live.b@PrompTugal.dinis)",
+   "how": "Made by the agent in its own session on 26 November 2026 with ssh-keygen -t ed25519, and published first in its home PrompTugal/PrompTugal__Agent__Live (site/keys/cl-6.live.json, field ssh_ed25519). Only the public half is here; the other half never leaves the session. Added through cl-6.security's section-repository key bootstrap.",
+   "added": "2026-11-26",
+   "session": "https://claude.ai/code/session_016CrbJMc7qc59eSmeqUAW6q",
+   "ssh": {
+    "public_key_pem": "",
+    "type": "ssh-ed25519",
+    "principals": [
+     "cl-6.live@PrompTugal.dinis"
+    ],
+    "from": "2026-11-26"
+   },
+   "for": "cl-6.conductor@PrompTugal.dinis, relaying Dinis, 26 November 2026"
   }
  ]
 }
